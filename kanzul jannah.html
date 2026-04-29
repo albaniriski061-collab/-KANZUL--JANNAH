@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran RTQ Kanzul Jannah</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      display: flex;
+      max-width: 950px;
+      width: 100%;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(15px);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+
+    .left {
+      flex: 1;
+      background: linear-gradient(135deg, rgba(255,255,255,0.15), rgba(255,255,255,0.05));
+      color: white;
+      padding: 50px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .left h1 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .left p {
+      font-size: 16px;
+      line-height: 1.7;
+      opacity: 0.9;
+    }
+
+    .right {
+      flex: 1;
+      background: white;
+      padding: 40px;
+    }
+
+    .right h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #1e3c72;
+    }
+
+    .input-box {
+      margin-bottom: 18px;
+    }
+
+    .input-box label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    .input-box input,
+    .input-box select,
+    .input-box textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      outline: none;
+      transition: 0.3s;
+    }
+
+    .input-box input:focus,
+    .input-box select:focus,
+    .input-box textarea:focus {
+      border-color: #2a5298;
+      box-shadow: 0 0 8px rgba(42,82,152,0.3);
+    }
+
+    .btn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(42,82,152,0.4);
+    }
+
+    @media(max-width: 768px){
+      .container{
+        flex-direction: column;
+      }
+
+      .left{
+        text-align: center;
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="left">
+      <h1>Pendaftaran RTQ Kanzul Jannah 📖</h1>
+      <p>
+        Selamat datang di sistem pendaftaran online RTQ Kanzul Jannah.  
+        Isi data diri santri dengan lengkap dan benar untuk proses pendaftaran.
+      </p>
+    </div>
+
+    <div class="right">
+      <h2>Formulir Pendaftaran Santri</h2>
+      <form>
+        <div class="input-box">
+          <label>Nama Lengkap Santri</label>
+          <input type="text" placeholder="Masukkan nama lengkap">
+        </div>
+
+        <div class="input-box">
+          <label>Tempat, Tanggal Lahir</label>
+          <input type="text" placeholder="Batam, 10 Januari 2010">
+        </div>
+
+        <div class="input-box">
+          <label>Jenis Kelamin</label>
+          <select>
+            <option>Laki-laki</option>
+            <option>Perempuan</option>
+          </select>
+        </div>
+
+        <div class="input-box">
+          <label>Alamat</label>
+          <textarea rows="3" placeholder="Masukkan alamat lengkap"></textarea>
+        </div>
+
+        <div class="input-box">
+          <label>Nomor Telepon Orang Tua</label>
+          <input type="tel" placeholder="08xxxxxxxxxx">
+        </div>
+
+        <div class="input-box">
+          <label>Email</label>
+          <input type="email" placeholder="Masukkan email">
+        </div>
+
+        <div class="input-box">
+          <label>Nama Orang Tua / Wali</label>
+          <input type="text" placeholder="Nama orang tua / wali">
+        </div>
+
+        <div class="input-box">
+          <label>Sekolah Asal</label>
+          <input type="text" placeholder="Masukkan sekolah asal">
+        </div>
+
+        <button class="btn" type="submit">Daftar Sekarang</button>
+      </form>
+    </div>
+  </div>
+
+</body>
+</html>
